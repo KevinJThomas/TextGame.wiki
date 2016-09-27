@@ -1,0 +1,5 @@
+## Introduction to the Game
+
+This project is creating a single-player text-based action/adventure game where the player has to overcome a wide variety of obstacles to survive in many different types of scenarios. Some of these scenarios will require the user to preform on a high strategic level, while other scenarios will be a more thoughtful and a problem-solving experience.
+
+The player will start on a predefined 'level one' which will get the him acquainted with some of the mechanics of the game as well as give him a taste of what could be to come in later levels. If he is able to successfully complete this first level, he will be moved onto the next one. This will continue until either the player fails to complete a level or he completes all of them. At the moment, there are no checkpoints in the game and failing one level will result in starting a new game.
