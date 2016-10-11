@@ -14,4 +14,4 @@ This scenario starts out with the player in a room with a few objects to look at
 * Sledge Hammer
 
 ## New Mechanics  
-In this scenario the player is introduced to gaining an arsenal of items to periodically use in different rooms. They are also forced to explore and get a sense of where they are because back-tracking is required.
+In this scenario the player is introduced to gaining an arsenal of items to periodically use in different rooms. They are also forced to explore and get a sense of where they are because back-tracking is required. This is the first scenario with multiple paths to the win condition.
