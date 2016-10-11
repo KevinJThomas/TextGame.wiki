@@ -6,11 +6,18 @@ This scenario starts out with the player in a dark room without vision. Eventual
 ## Mechanics  
 * Vision
 * Health
-* Poison/Bleed
+* Bleeding
 
 ## Items  
 * Torch
 * Lighter
+* Sheet
+* Gun
+* Vial
+* Amulet
+* Shuriken
+* Holy Water
+* Bandage
 
 ## New Mechanics  
-In this scenario the player is introduced to needing light to see in dark areas, having to worry about his health, and damage that can occur over time.
+In this scenario the player is introduced to needing light to see in dark areas, having to worry about his health, and damage that can occur over time. This is also the first scenario where there are multiple win conditions.
